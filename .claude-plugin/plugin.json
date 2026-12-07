@@ -7,5 +7,18 @@
     "url": "https://spotlight.events"
   },
   "homepage": "https://spotlight.events",
-  "repository": "https://github.com/spotlight-events/spotlight-claude-plugin"
+  "repository": "https://github.com/spotlight-events/spotlight-claude-plugin",
+  "displayName": "Spotlight",
+  "keywords": [
+    "events",
+    "ticketing",
+    "RSVP",
+    "guest lists",
+    "website checkout",
+    "community"
+  ],
+  "privacyPolicyUrl": "https://spotlight.events/privacy",
+  "termsOfServiceUrl": "https://spotlight.events/terms",
+  "supportUrl": "https://spotlight.events/support",
+  "documentationUrl": "https://docs.spotlight.events/docs/mcp-agents.md"
 }
