@@ -1,6 +1,6 @@
 # Spotlight
 
-Use Spotlight in Claude to set up a ticketed event, collect RSVPs and plus-ones, or check ticket sales and attendance. Guests can buy tickets on a Spotlight event page or through Spotlight checkout on your website.
+Let guests browse events, buy tickets, and RSVP on your own website. Spotlight powers the event pages and checkout while you control how they look. You can also launch with a hosted Spotlight page. Use Claude to create events, set ticket prices, and see how many people are coming.
 
 Sign in to Spotlight when Claude prompts you, select the organization you want to work with, and choose what Claude can do. The setup skill helps you create your first event or add checkout to your website. If your site needs a code change, the skill provides instructions for the person or coding agent with access to it.
 
