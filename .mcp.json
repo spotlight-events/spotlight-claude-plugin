@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spotlight": {
+      "type": "http",
+      "url": "https://spotlight.events/api/mcp"
+    }
+  }
+}
