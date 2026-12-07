@@ -11,7 +11,7 @@ For sales across events, use the sales summary. For a specific event, use its de
 
 ## Guests and plus-ones
 
-Use RSVP aggregates for a headcount question. Report accepted guest entries and accepted plus-ones separately, and add them for the confirmed party size. Keep maybe, declined, and pending responses separate. If an aggregate does not identify the plus-ones belonging to accepted guests, use the accepted guest records and complete pagination for an accurate total. Retrieve individual guest details only when the requested task needs them. For a check-in, identify the guest and requested party size, then report the actual checked-in, queued, refused, or partial outcome returned by Spotlight.
+Use RSVP aggregates for a headcount question. Report accepted guest entries and accepted plus-ones separately, and add them for the confirmed party size. Keep maybe, declined, and pending responses separate. If an aggregate does not identify the plus-ones belonging to accepted guests, use the accepted guest records and complete pagination for an accurate total. Retrieve individual guest details only when the requested task needs them. For a check-in, identify the guest and requested party size, then report the actual checked-in, queued, refused, or partial outcome returned by Spotlight. Include any room-full warning and its returned occupancy and capacity in the result.
 
 ## Event, ticket, and discount changes
 
