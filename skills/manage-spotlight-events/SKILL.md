@@ -3,7 +3,7 @@ name: manage-spotlight-events
 description: Manage existing Spotlight events, ticket tiers, promo codes, guest lists, and check-ins. Use when an organizer asks about ticket sales, remaining inventory, RSVP headcount or plus-ones, discounts, or changes to an event they already run.
 ---
 
-Resolve the requested event inside the connected organization. Use the available event list when the event ID is unknown, and ask which event if multiple results match. Use the returned organization page_url when the organizer needs their public page. Treat the current connection’s tools and permissions as authoritative.
+Resolve the requested event inside the connected organization. Use the available event list when the event ID is unknown, and ask which event if multiple results match. Use the returned organization page address when the organizer needs their public page. Treat the current connection’s tools and permissions as authoritative.
 
 ## Ticket sales and inventory
 
@@ -15,9 +15,9 @@ Use RSVP aggregates for a headcount question. Report accepted guest entries and 
 
 ## Event, ticket, and discount changes
 
-Read the existing event or offer before modifying it. Resolve any missing date, local time, time zone, tier, price, quantity, or discount expiration needed for the requested change. Preserve fields the organizer has not asked to change. Use the existing event ID for edits and the returned discount ID for promo-code changes. Reuse an idempotency key if retrying an operation that supports one.
+Read the existing event or offer before modifying it. Resolve any missing date, local time, time zone, tier, price, quantity, or discount expiration needed for the requested change. Preserve fields the organizer has not asked to change. Use the existing event ID for edits and the returned discount ID for promo-code changes. Reuse the same idempotency value if retrying an operation that supports one.
 
-Creating a draft, publishing an event, changing admission rules, and issuing tickets have different effects. Match the organizer’s requested state. Inspect the result before claiming success. If publishing saves a draft with a reason, explain the returned reason and continue with that event. An event with registrations may reject a return to draft. Report that restriction without substituting cancellation or deletion. Preview destructive actions when the tool supports dry_run, and obtain authorization for their actual effects.
+Creating a draft, publishing an event, changing admission rules, and issuing tickets have different effects. Match the organizer’s requested state. Inspect the result before claiming success. If publishing saves a draft with a reason, explain the returned reason and continue with that event. An event with registrations may reject a return to draft. Report that restriction without substituting cancellation or deletion. Preview destructive actions when the tool offers a preview, and get the organizer’s go-ahead before their actual effects.
 
 ## Website and connection boundaries
 

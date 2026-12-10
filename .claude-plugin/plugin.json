@@ -1,13 +1,12 @@
 {
   "name": "spotlight",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Own your events. Sell tickets and take RSVPs on your own website, and build a community that comes back.",
   "author": {
     "name": "Spotlight",
     "url": "https://spotlight.events"
   },
   "homepage": "https://spotlight.events",
-  "repository": "https://github.com/spotlight-events/spotlight-claude-plugin",
   "displayName": "Spotlight",
   "icon": "./icon.png",
   "keywords": [
