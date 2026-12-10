@@ -27,8 +27,4 @@ Sign in to Spotlight when Claude prompts you, select the organization you want t
 - How are ticket sales tracking, and how many tickets are left?
 - How many people should I plan for at my dinner, including plus-ones?
 
-## Review examples
-
-The [review cases](./review-cases.md) include all five functional cases and three boundary cases for the seeded Demo Brand organization.
-
 [Connection guide](https://docs.spotlight.events/docs/mcp-agents.md) · [Privacy policy](https://spotlight.events/privacy) · [Support](https://spotlight.events/support)
