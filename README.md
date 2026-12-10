@@ -26,5 +26,3 @@ Sign in to Spotlight when Claude prompts you, select the organization you want t
 - I’m hosting a launch party and need a way to collect RSVPs and track plus-ones.
 - How are ticket sales tracking, and how many tickets are left?
 - How many people should I plan for at my dinner, including plus-ones?
-
-[Connection guide](https://docs.spotlight.events/docs/mcp-agents.md) · [Privacy policy](https://spotlight.events/privacy) · [Support](https://spotlight.events/support)
