@@ -1,6 +1,6 @@
 {
   "name": "spotlight",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Own your events. Sell tickets and take RSVPs on your own website, and build a community that comes back.",
   "author": {
     "name": "Spotlight",
@@ -15,5 +15,6 @@
     "guest lists",
     "website checkout",
     "community"
-  ]
+  ],
+  "privacyPolicyUrl": "https://spotlight.events/privacy"
 }
