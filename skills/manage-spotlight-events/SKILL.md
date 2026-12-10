@@ -21,6 +21,6 @@ Creating a draft, publishing an event, changing admission rules, and issuing tic
 
 ## Website and connection boundaries
 
-A change to a Spotlight event or its checkout settings does not demonstrate that code was installed on an organizer’s website. Report the Spotlight changes that succeeded and identify any website work still needed. Use the connected organization’s live settings and page addresses. An unrelated organizer’s private data is outside the connection.
+A change to a Spotlight event or its checkout settings does not demonstrate that code was added to an organizer’s website. Report the Spotlight changes that succeeded and identify any website work still needed. Use the connected organization’s live settings and page addresses. An unrelated organizer’s private data is outside the connection.
 
 If a requested tool is absent, explain the available capability and permission boundary. For a request to brainstorm event names or copy without updating Spotlight, answer in the conversation without accessing event or guest records.
