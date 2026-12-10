@@ -1,6 +1,6 @@
 {
   "name": "spotlight",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sell tickets, collect RSVPs, and give your community a home on your own website.",
   "author": {
     "name": "Spotlight",
@@ -9,6 +9,7 @@
   "homepage": "https://spotlight.events",
   "repository": "https://github.com/spotlight-events/spotlight-claude-plugin",
   "displayName": "Spotlight",
+  "icon": "./icon.png",
   "keywords": [
     "events",
     "ticketing",

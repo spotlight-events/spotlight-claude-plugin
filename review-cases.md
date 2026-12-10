@@ -1,6 +1,6 @@
 # Spotlight review cases
 
-These cases cover the Spotlight connector and its companion Claude plugin. Use the reviewer account connected to Demo Brand, with event read and write access. Guest messaging is outside this connection’s grant. Reviewer credentials are supplied through the review access process.
+These cases cover the Spotlight connector and its companion Claude plugin. Use the reviewer account connected to Demo Brand, with event read and write access. Guest messaging is outside this connection’s grant. Reviewer sign-in details are supplied through the review access process.
 
 These are evaluation scenarios, not a record of completed Claude tests. Seed values describe the prepared demo data. If a reviewer changes the fixtures, use the returned current data when assessing subsequent answers.
 
@@ -18,7 +18,7 @@ The relevant tools are list_events, list_ticket_types.
 
 > I want people to buy tickets to Summer Rooftop Social without leaving my website. What tickets can I sell, and how do I add checkout?
 
-Report General Admission at $25 and VIP at $60. Explain how to add Spotlight checkout through Backstage. Direct the organizer to the website integration steps for whoever maintains the site, and distinguish those edits from Spotlight settings.
+Report General Admission at 25 US dollars and VIP at 60 US dollars. Explain how to add Spotlight checkout through Backstage. Direct the organizer to the website integration steps for whoever maintains the site, and distinguish those edits from Spotlight settings.
 
 The relevant tools are list_events, list_ticket_types.
 
