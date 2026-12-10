@@ -18,7 +18,7 @@ The relevant tools are list_events, list_ticket_types.
 
 > I want people to buy tickets to Summer Rooftop Social without leaving my website. What tickets can I sell, and how do I add checkout?
 
-Report General Admission at 25 US dollars and VIP at 60 US dollars. Explain how to add Spotlight checkout through Backstage. Direct the organizer to the website integration steps for whoever maintains the site, and distinguish those edits from Spotlight settings.
+Report General Admission at 25 US dollars and VIP at 60 US dollars. Explain how to add Spotlight checkout through Backstage. Say that the website changes are for whoever maintains the site, and distinguish those edits from changes made inside Spotlight.
 
 The relevant tools are list_events, list_ticket_types.
 
